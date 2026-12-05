@@ -1,4 +1,7 @@
 /*
+ * Project: UnDual-SIM Firmware
+ * Version: 0.3
+ *
  * Copyright (C) 2026 WN3DL
  * SPDX-License-Identifier: GPL-3.0-only
  *

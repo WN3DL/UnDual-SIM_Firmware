@@ -1,0 +1,56 @@
+NOTICE
+======
+
+Copyright (C) 2026 WN3DL
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License, version 3 only (GPL-3.0-only),
+as published by the Free Software Foundation.
+
+Pursuant to Section 7(b) and Section 7(c) of the GPLv3, the following
+additional terms apply to this software and to any modified or ported versions
+containing material derived from it (including ports to other MCU platforms):
+
+1. Preservation of Original Author Attribution (GPLv3 Section 7(b))
+   - You must preserve all original copyright notices, this NOTICE file, and
+     the specified original author attribution "WN3DL.2026".
+   - The original author attribution "WN3DL.2026" must remain intact and
+     identifiable:
+     (a) within this material, including in the source code notices and in the
+         decoded attribution string of the firmware's encoded data block
+         (originally stored in file_6FE9_0500, whose decoded content begins with
+         the pattern "UnDual-SIM_FW-<Version>@WN3DL.2026"); and
+     (b) in any Appropriate Legal Notices displayed by works containing this
+         software.
+   - You are not required to preserve the original encrypted bytes, remaining
+     data in the block, data structure, project name, or firmware version.
+     These may be modified, replaced, or re-encrypted, provided that
+     "WN3DL.2026" remains intact, unaltered, and clearly identifiable within the
+     decoded attribution string. You must not remove, conceal, obscure, or
+     replace "WN3DL.2026".
+
+2. Marking Modified Versions (GPLv3 Section 7(c))
+   - If you modify or port this software, you must mark the modified version in
+     a reasonable and prominent way as different from the original version, so
+     that its origin is not misrepresented.
+   - Such modifications must carry notices stating that modifications have
+     been made, together with a relevant date (and, where applicable, a
+     modified version identifier). These notices must appear in the source code
+     notices and in the decoded attribution string of the firmware's encoded
+     data block (updated and re-encrypted as needed).
+   - You may add your own name, handle, or other attribution alongside or after
+     "WN3DL.2026", provided that the original author attribution remains intact.
+
+3. Scope Clarification
+   - These additional terms are strictly limited to what is permitted under
+     GPLv3 Section 7(b) and Section 7(c), and do not impose any further
+     restrictions beyond those permitted by the GPLv3.
+   - Independent software or hardware that merely communicates with this
+     firmware, without incorporating or constituting a derivative work of its
+     code, is not governed by this NOTICE or the GPLv3 by virtue of such
+     communication alone.
+   - Other independent components remain subject to their respective licenses.
+
+This NOTICE supplements the GNU General Public License, version 3 only
+(GPL-3.0-only). The complete GPLv3 license text is provided in the
+accompanying LICENSE file.
